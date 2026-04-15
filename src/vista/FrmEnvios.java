@@ -16,11 +16,11 @@ public class FrmEnvios extends JFrame {
     public FrmEnvios() {
 
         setTitle("Empresa de Envios");
-        setSize(700, 500); // 
+        setSize(700, 500); 
         setLayout(null);
         setDefaultCloseOperation(EXIT_ON_CLOSE);
 
-        // 🔹 CAMPOS
+        
         JLabel lbl1 = new JLabel("Cliente:");
         lbl1.setBounds(10, 10, 100, 20);
         add(lbl1);
@@ -53,7 +53,7 @@ public class FrmEnvios extends JFrame {
         txtDistancia.setBounds(100, 100, 150, 20);
         add(txtDistancia);
 
-        // 🔹 BOTONES TIPO ENVÍO
+        
         JButton btnTerrestre = new JButton("Terrestre");
         btnTerrestre.setBounds(300, 10, 120, 25);
         add(btnTerrestre);
@@ -113,7 +113,7 @@ public class FrmEnvios extends JFrame {
             return;
         }
 
-        // solo mostrar en tabla (ya fue agregado antes)
+        
         modeloTabla.addRow(new Object[]{
             cliente, codigo, peso, distancia, "Guardado", "-"
         });
